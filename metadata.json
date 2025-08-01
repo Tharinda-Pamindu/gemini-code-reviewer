@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Code Reviewer",
+  "description": "An AI-powered code review tool that mimics the VS Code interface. Paste your code, select the language, and get instant feedback on quality, performance, and potential bugs from Gemini.",
+  "requestFramePermissions": []
+}
